@@ -63,20 +63,11 @@
         "posicao": "ATA"
     },
     {
-        "id": "2bc5569f-549d-4c82-919d-81c8c484e602",
-        "nome": "LEO",
-        "foto_url": "/peladeiros/leo.jpg",
-        "convidado": false,
-        "ordem": 8,
-        "created_at": "2026-06-27T01:09:03.213115+00:00",
-        "posicao": "ATA"
-    },
-    {
         "id": "185c2a01-a2fe-4e0c-89db-fbefe8bdac51",
         "nome": "MONKEY",
         "foto_url": "/peladeiros/monkey.jpg",
         "convidado": false,
-        "ordem": 9,
+        "ordem": 8,
         "created_at": "2026-06-27T01:09:03.213115+00:00",
         "posicao": "ATA"
     },
@@ -85,9 +76,18 @@
         "nome": "GABI MELO",
         "foto_url": "/peladeiros/gabi_melo.jpg",
         "convidado": false,
-        "ordem": 10,
+        "ordem": 9,
         "created_at": "2026-06-27T01:09:03.213115+00:00",
         "posicao": "DEF"
+    },
+    {
+        "id": "2bc5569f-549d-4c82-919d-81c8c484e602",
+        "nome": "LEO",
+        "foto_url": "/peladeiros/leo.jpg",
+        "convidado": false,
+        "ordem": 10,
+        "created_at": "2026-06-27T01:09:03.213115+00:00",
+        "posicao": "ATA"
     },
     {
         "id": "7cd0cce4-7a79-4be3-9cd4-d0c320c0c225",
@@ -198,31 +198,31 @@
         "posicao": "DEF"
     },
     {
-        "id": "5293f2e0-5337-403b-9dbb-df3a3dfc63ef",
-        "nome": "DR. WAGNER",
-        "foto_url": null,
-        "convidado": false,
-        "ordem": 23,
-        "created_at": "2026-06-27T01:09:03.213115+00:00",
-        "posicao": "DEF"
-    },
-    {
         "id": "90bb446f-82b7-4311-9b1a-98ad4f90323b",
         "nome": "GUSTAVO",
         "foto_url": "/peladeiros/gustavo.jpg",
         "convidado": false,
-        "ordem": 24,
+        "ordem": 23,
         "created_at": "2026-06-27T01:09:03.213115+00:00",
         "posicao": "MEI"
     },
     {
-        "id": "68587d63-1bae-44c4-b24b-45bc96435475",
-        "nome": "LIPIN",
-        "foto_url": "/peladeiros/lipin.jpg",
+        "id": "5293f2e0-5337-403b-9dbb-df3a3dfc63ef",
+        "nome": "DR. WAGNER",
+        "foto_url": null,
+        "convidado": false,
+        "ordem": 24,
+        "created_at": "2026-06-27T01:09:03.213115+00:00",
+        "posicao": "DEF"
+    },
+    {
+        "id": "fd761f16-8208-4d3a-96cb-13d1007b128a",
+        "nome": "MICHEL",
+        "foto_url": "/peladeiros/michel.jpg",
         "convidado": false,
         "ordem": 25,
         "created_at": "2026-06-27T01:09:03.213115+00:00",
-        "posicao": "ATA"
+        "posicao": "DEF"
     },
     {
         "id": "d69529e7-38c4-4dce-9ad5-8c0a127de45e",
@@ -243,11 +243,20 @@
         "posicao": "DEF"
     },
     {
-        "id": "fd761f16-8208-4d3a-96cb-13d1007b128a",
-        "nome": "MICHEL",
-        "foto_url": "/peladeiros/michel.jpg",
+        "id": "68587d63-1bae-44c4-b24b-45bc96435475",
+        "nome": "LIPIN",
+        "foto_url": "/peladeiros/lipin.jpg",
         "convidado": false,
         "ordem": 28,
+        "created_at": "2026-06-27T01:09:03.213115+00:00",
+        "posicao": "ATA"
+    },
+    {
+        "id": "74495920-2a82-4e28-85c0-a1b63ee7e3bc",
+        "nome": "RAPHAEL",
+        "foto_url": null,
+        "convidado": false,
+        "ordem": 29,
         "created_at": "2026-06-27T01:09:03.213115+00:00",
         "posicao": "DEF"
     },
@@ -256,18 +265,9 @@
         "nome": "WASHINGTON",
         "foto_url": "/peladeiros/washington.jpg",
         "convidado": false,
-        "ordem": 29,
-        "created_at": "2026-06-27T01:09:03.213115+00:00",
-        "posicao": "MEI"
-    },
-    {
-        "id": "74495920-2a82-4e28-85c0-a1b63ee7e3bc",
-        "nome": "RAPHAEL",
-        "foto_url": null,
-        "convidado": false,
         "ordem": 30,
         "created_at": "2026-06-27T01:09:03.213115+00:00",
-        "posicao": "DEF"
+        "posicao": "MEI"
     },
     {
         "id": "8463deff-c627-4791-b5be-e04ed0da867f",
