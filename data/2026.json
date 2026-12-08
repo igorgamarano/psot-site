@@ -1,6 +1,6 @@
 {
  "season": "2026",
- "total_rodadas": 35,
+ "total_rodadas": 36,
  "rounds": [
   {
    "rodada": 1,
@@ -3136,6 +3136,89 @@
     "PS": "D",
     "GUSTAVO": "D"
    }
+  },
+  {
+   "rodada": 36,
+   "data": "28.11.2026",
+   "placar_final": [
+    12,
+    10
+   ],
+   "intervalo": [
+    4,
+    5
+   ],
+   "vencedor": "PRETO",
+   "time_preto": [
+    "JHONATAS",
+    "GIU",
+    "FAFAH",
+    "ERILDO",
+    "GABI MELO",
+    "LEO",
+    "MARCOS",
+    "GABRIEL",
+    "ALEXANDRE",
+    "DR. MAURO",
+    "MARRECO",
+    "RAPHAEL"
+   ],
+   "time_azul": [
+    "WESLEN",
+    "MICHEL",
+    "ZÉ RENATO",
+    "MOSÉ",
+    "LUCAS",
+    "HUMBERTO",
+    "IGOR",
+    "VINICIUS",
+    "MONKEY",
+    "RODRIGO",
+    "GUSTAVO",
+    "FABRÍCIO",
+    "PS"
+   ],
+   "gols": {
+    "GABRIEL": 6,
+    "MARCOS": 3,
+    "VINICIUS": 3,
+    "ALEXANDRE": 2,
+    "MONKEY": 2,
+    "PS": 2,
+    "GABI MELO": 1,
+    "IGOR": 1,
+    "MOSÉ": 1,
+    "RODRIGO": 1
+   },
+   "reconstituida": false,
+   "cartoes": [],
+   "resultados": {
+    "JHONATAS": "V",
+    "GIU": "V",
+    "FAFAH": "V",
+    "ERILDO": "V",
+    "GABI MELO": "V",
+    "LEO": "V",
+    "MARCOS": "V",
+    "GABRIEL": "V",
+    "ALEXANDRE": "V",
+    "DR. MAURO": "V",
+    "MARRECO": "V",
+    "RAPHAEL": "V",
+    "WESLEN": "D",
+    "MICHEL": "D",
+    "ZÉ RENATO": "D",
+    "MOSÉ": "D",
+    "LUCAS": "D",
+    "HUMBERTO": "D",
+    "IGOR": "D",
+    "VINICIUS": "D",
+    "MONKEY": "D",
+    "RODRIGO": "D",
+    "GUSTAVO": "D",
+    "FABRÍCIO": "D",
+    "PS": "D"
+   }
   }
  ],
  "players": [
@@ -3149,7 +3232,7 @@
    "derrotas": 7,
    "jogos": 22,
    "data_nasc": "20/08/1944",
-   "faltas": 30,
+   "faltas": 33,
    "cartoes": {
     "CA": 0,
     "CAz": 0,
@@ -3163,8 +3246,8 @@
    "gols": 2,
    "vitorias": 9,
    "empates": 6,
-   "derrotas": 19,
-   "jogos": 34,
+   "derrotas": 20,
+   "jogos": 35,
    "data_nasc": "07/10/1956",
    "faltas": 3,
    "cartoes": {
@@ -3183,7 +3266,7 @@
    "derrotas": 3,
    "jogos": 9,
    "data_nasc": "28/10/1952",
-   "faltas": 74,
+   "faltas": 77,
    "cartoes": {
     "CA": 0,
     "CAz": 0,
@@ -3200,7 +3283,7 @@
    "derrotas": 13,
    "jogos": 34,
    "data_nasc": "20/07/1963",
-   "faltas": 3,
+   "faltas": 4,
    "cartoes": {
     "CA": 1,
     "CAz": 0,
@@ -3217,7 +3300,7 @@
    "derrotas": 7,
    "jogos": 18,
    "data_nasc": "22/12/1965",
-   "faltas": 51,
+   "faltas": 54,
    "cartoes": {
     "CA": 0,
     "CAz": 0,
@@ -3228,11 +3311,11 @@
    "nome": "Alexandre Guasti Monjardim",
    "apelido": "ALEXANDRE",
    "numero": "6",
-   "gols": 50,
-   "vitorias": 19,
+   "gols": 52,
+   "vitorias": 20,
    "empates": 6,
    "derrotas": 9,
-   "jogos": 34,
+   "jogos": 35,
    "data_nasc": "30/01/1984",
    "faltas": 3,
    "cartoes": {
@@ -3246,10 +3329,10 @@
    "apelido": "GIU",
    "numero": "4",
    "gols": 0,
-   "vitorias": 14,
+   "vitorias": 15,
    "empates": 6,
    "derrotas": 15,
-   "jogos": 35,
+   "jogos": 36,
    "data_nasc": "06/02/1970",
    "faltas": 3,
    "cartoes": {
@@ -3265,8 +3348,8 @@
    "gols": 27,
    "vitorias": 13,
    "empates": 6,
-   "derrotas": 13,
-   "jogos": 32,
+   "derrotas": 14,
+   "jogos": 33,
    "data_nasc": "29/11/1988",
    "faltas": 9,
    "cartoes": {
@@ -3280,10 +3363,10 @@
    "apelido": "LEO",
    "numero": "31",
    "gols": 33,
-   "vitorias": 15,
+   "vitorias": 16,
    "empates": 5,
    "derrotas": 12,
-   "jogos": 32,
+   "jogos": 33,
    "data_nasc": "28/04/1995",
    "faltas": 9,
    "cartoes": {
@@ -3296,11 +3379,11 @@
    "nome": "Filipe Nascimento Mosé",
    "apelido": "MOSÉ",
    "numero": "39",
-   "gols": 11,
+   "gols": 12,
    "vitorias": 10,
    "empates": 5,
-   "derrotas": 16,
-   "jogos": 31,
+   "derrotas": 17,
+   "jogos": 32,
    "data_nasc": "17/08/1991",
    "faltas": 10,
    "cartoes": {
@@ -3314,10 +3397,10 @@
    "apelido": "FAFAH",
    "numero": "34",
    "gols": 4,
-   "vitorias": 9,
+   "vitorias": 10,
    "empates": 5,
    "derrotas": 14,
-   "jogos": 28,
+   "jogos": 29,
    "data_nasc": "28/12/1984",
    "faltas": 11,
    "cartoes": {
@@ -3330,11 +3413,11 @@
    "nome": "Bruno Nascimento Mosé",
    "apelido": "MONKEY",
    "numero": "33",
-   "gols": 23,
+   "gols": 25,
    "vitorias": 9,
    "empates": 6,
-   "derrotas": 16,
-   "jogos": 31,
+   "derrotas": 17,
+   "jogos": 32,
    "data_nasc": "03/08/1987",
    "faltas": 6,
    "cartoes": {
@@ -3347,11 +3430,11 @@
    "nome": "Gabriel Pereira de Melo",
    "apelido": "GABI MELO",
    "numero": "40",
-   "gols": 4,
-   "vitorias": 14,
+   "gols": 5,
+   "vitorias": 15,
    "empates": 6,
    "derrotas": 10,
-   "jogos": 30,
+   "jogos": 31,
    "data_nasc": "12/09/2006",
    "faltas": 7,
    "cartoes": {
@@ -3364,11 +3447,11 @@
    "nome": "Rodrigo Augusto Pereira Mattos",
    "apelido": "RODRIGO",
    "numero": "22",
-   "gols": 5,
+   "gols": 6,
    "vitorias": 13,
    "empates": 6,
-   "derrotas": 14,
-   "jogos": 33,
+   "derrotas": 15,
+   "jogos": 34,
    "data_nasc": "14/02/1996",
    "faltas": 11,
    "cartoes": {
@@ -3381,11 +3464,11 @@
    "nome": "Gabriel Leão Marques de Faria",
    "apelido": "GABRIEL",
    "numero": "20",
-   "gols": 74,
-   "vitorias": 16,
+   "gols": 80,
+   "vitorias": 17,
    "empates": 5,
    "derrotas": 12,
-   "jogos": 33,
+   "jogos": 34,
    "data_nasc": "20/07/1989",
    "faltas": 9,
    "cartoes": {
@@ -3398,11 +3481,11 @@
    "nome": "Vinicius Sattler Barroso",
    "apelido": "VINICIUS",
    "numero": "18",
-   "gols": 55,
+   "gols": 58,
    "vitorias": 14,
    "empates": 5,
-   "derrotas": 11,
-   "jogos": 30,
+   "derrotas": 12,
+   "jogos": 31,
    "data_nasc": "21/07/2000",
    "faltas": 15,
    "cartoes": {
@@ -3418,8 +3501,8 @@
    "gols": 22,
    "vitorias": 13,
    "empates": 6,
-   "derrotas": 12,
-   "jogos": 31,
+   "derrotas": 13,
+   "jogos": 32,
    "data_nasc": "25/08/2008",
    "faltas": 13,
    "cartoes": {
@@ -3432,11 +3515,11 @@
    "nome": "Marcos Vinicius de Oliveira",
    "apelido": "MARCOS",
    "numero": "11",
-   "gols": 16,
-   "vitorias": 12,
+   "gols": 19,
+   "vitorias": 13,
    "empates": 5,
    "derrotas": 13,
-   "jogos": 30,
+   "jogos": 31,
    "data_nasc": "29/11/1985",
    "faltas": 18,
    "cartoes": {
@@ -3452,8 +3535,8 @@
    "gols": 6,
    "vitorias": 14,
    "empates": 4,
-   "derrotas": 12,
-   "jogos": 30,
+   "derrotas": 13,
+   "jogos": 31,
    "data_nasc": "22/03/1974",
    "faltas": 17,
    "cartoes": {
@@ -3472,7 +3555,7 @@
    "derrotas": 7,
    "jogos": 20,
    "data_nasc": "30/03/1990",
-   "faltas": 39,
+   "faltas": 42,
    "cartoes": {
     "CA": 1,
     "CAz": 0,
@@ -3484,10 +3567,10 @@
    "apelido": "ERILDO",
    "numero": "12",
    "gols": 3,
-   "vitorias": 18,
+   "vitorias": 19,
    "empates": 4,
    "derrotas": 6,
-   "jogos": 28,
+   "jogos": 29,
    "data_nasc": "28/09/1981",
    "faltas": 21,
    "cartoes": {
@@ -3500,11 +3583,11 @@
    "nome": "Igor Colodetti Prudêncio",
    "apelido": "IGOR",
    "numero": "10",
-   "gols": 26,
+   "gols": 27,
    "vitorias": 9,
    "empates": 5,
-   "derrotas": 8,
-   "jogos": 22,
+   "derrotas": 9,
+   "jogos": 23,
    "data_nasc": "07/02/1995",
    "faltas": 19,
    "cartoes": {
@@ -3523,7 +3606,7 @@
    "derrotas": 9,
    "jogos": 24,
    "data_nasc": "10/03/1979",
-   "faltas": 34,
+   "faltas": 37,
    "cartoes": {
     "CA": 1,
     "CAz": 0,
@@ -3540,7 +3623,7 @@
    "derrotas": 4,
    "jogos": 17,
    "data_nasc": "01/12/1991",
-   "faltas": 38,
+   "faltas": 41,
    "cartoes": {
     "CA": 3,
     "CAz": 0,
@@ -3554,8 +3637,8 @@
    "gols": 4,
    "vitorias": 13,
    "empates": 4,
-   "derrotas": 9,
-   "jogos": 26,
+   "derrotas": 10,
+   "jogos": 27,
    "data_nasc": "23/03/1989",
    "faltas": 28,
    "cartoes": {
@@ -3574,7 +3657,7 @@
    "derrotas": 3,
    "jogos": 17,
    "data_nasc": "24/08/1971",
-   "faltas": 46,
+   "faltas": 49,
    "cartoes": {
     "CA": 5,
     "CAz": 0,
@@ -3588,8 +3671,8 @@
    "gols": 1,
    "vitorias": 10,
    "empates": 4,
-   "derrotas": 9,
-   "jogos": 23,
+   "derrotas": 10,
+   "jogos": 24,
    "data_nasc": "04/11/2000",
    "faltas": 38,
    "cartoes": {
@@ -3602,13 +3685,13 @@
    "nome": "Paulo Sérgio dos Santos Machado",
    "apelido": "PS",
    "numero": "38",
-   "gols": 9,
+   "gols": 11,
    "vitorias": 8,
    "empates": 5,
-   "derrotas": 16,
-   "jogos": 29,
+   "derrotas": 17,
+   "jogos": 30,
    "data_nasc": "02/06/1993",
-   "faltas": 26,
+   "faltas": 27,
    "cartoes": {
     "CA": 3,
     "CAz": 0,
@@ -3625,7 +3708,7 @@
    "derrotas": 10,
    "jogos": 21,
    "data_nasc": "16/09/1990",
-   "faltas": 38,
+   "faltas": 41,
    "cartoes": {
     "CA": 1,
     "CAz": 0,
@@ -3637,10 +3720,10 @@
    "apelido": "RAPHAEL",
    "numero": "41",
    "gols": 0,
-   "vitorias": 4,
+   "vitorias": 5,
    "empates": 3,
    "derrotas": 8,
-   "jogos": 15,
+   "jogos": 16,
    "data_nasc": "12/03/1979",
    "faltas": 46,
    "cartoes": {
@@ -3654,12 +3737,12 @@
    "apelido": "MARRECO",
    "numero": "26",
    "gols": 0,
-   "vitorias": 6,
+   "vitorias": 7,
    "empates": 1,
    "derrotas": 4,
-   "jogos": 11,
+   "jogos": 12,
    "data_nasc": "31/01/1974",
-   "faltas": 75,
+   "faltas": 76,
    "cartoes": {
     "CA": 3,
     "CAz": 1,
@@ -3676,7 +3759,7 @@
    "derrotas": 10,
    "jogos": 18,
    "data_nasc": "02/08/2010",
-   "faltas": 60,
+   "faltas": 63,
    "cartoes": {
     "CA": 0,
     "CAz": 0,
@@ -3688,12 +3771,12 @@
    "apelido": "DR. MAURO",
    "numero": "9",
    "gols": 0,
-   "vitorias": 2,
+   "vitorias": 3,
    "empates": 2,
    "derrotas": 6,
-   "jogos": 10,
+   "jogos": 11,
    "data_nasc": "29/01/1971",
-   "faltas": 89,
+   "faltas": 90,
    "cartoes": {
     "CA": 0,
     "CAz": 0,
@@ -3710,7 +3793,7 @@
    "derrotas": 0,
    "jogos": 0,
    "data_nasc": "23/03/1992",
-   "faltas": 98,
+   "faltas": 101,
    "cartoes": {
     "CA": 0,
     "CAz": 0,
@@ -3727,7 +3810,7 @@
    "derrotas": 3,
    "jogos": 4,
    "data_nasc": "02/09/1985",
-   "faltas": 95,
+   "faltas": 98,
    "cartoes": {
     "CA": 0,
     "CAz": 0,
@@ -3739,10 +3822,10 @@
    "apelido": "JHONATAS",
    "numero": "99",
    "gols": 0,
-   "vitorias": 14,
+   "vitorias": 15,
    "empates": 4,
    "derrotas": 7,
-   "jogos": 25,
+   "jogos": 26,
    "data_nasc": "06/03/2001",
    "faltas": 30,
    "cartoes": {
@@ -3792,8 +3875,8 @@
    "gols": 0,
    "vitorias": 3,
    "empates": 1,
-   "derrotas": 6,
-   "jogos": 10,
+   "derrotas": 7,
+   "jogos": 11,
    "data_nasc": "",
    "faltas": 75,
    "cartoes": {
@@ -3806,15 +3889,15 @@
  "artilharia": [
   {
    "apelido": "GABRIEL",
-   "gols": 74
+   "gols": 80
   },
   {
    "apelido": "VINICIUS",
-   "gols": 55
+   "gols": 58
   },
   {
    "apelido": "ALEXANDRE",
-   "gols": 50
+   "gols": 52
   },
   {
    "apelido": "LEO",
@@ -3826,11 +3909,11 @@
   },
   {
    "apelido": "IGOR",
-   "gols": 26
+   "gols": 27
   },
   {
    "apelido": "MONKEY",
-   "gols": 23
+   "gols": 25
   },
   {
    "apelido": "LUCAS",
@@ -3842,7 +3925,7 @@
   },
   {
    "apelido": "MARCOS",
-   "gols": 16
+   "gols": 19
   },
   {
    "apelido": "GAMA",
@@ -3850,6 +3933,10 @@
   },
   {
    "apelido": "MOSÉ",
+   "gols": 12
+  },
+  {
+   "apelido": "PS",
    "gols": 11
   },
   {
@@ -3857,23 +3944,19 @@
    "gols": 10
   },
   {
-   "apelido": "PS",
-   "gols": 9
-  },
-  {
    "apelido": "FABRÍCIO",
    "gols": 6
   },
   {
    "apelido": "RODRIGO",
+   "gols": 6
+  },
+  {
+   "apelido": "GABI MELO",
    "gols": 5
   },
   {
    "apelido": "FAFAH",
-   "gols": 4
-  },
-  {
-   "apelido": "GABI MELO",
    "gols": 4
   },
   {
@@ -3914,11 +3997,11 @@
   }
  ],
  "stats": {
-  "total_gols": 433,
-  "media_gols": 12.37,
-  "vitoria_preto": 15,
+  "total_gols": 455,
+  "media_gols": 12.64,
+  "vitoria_preto": 16,
   "vitoria_azul": 14,
   "empates": 6,
-  "rodadas_com_dados": 35
+  "rodadas_com_dados": 36
  }
 }
